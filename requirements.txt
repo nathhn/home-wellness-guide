@@ -1,0 +1,5 @@
+streamlit>=1.41
+langchain-ollama
+langchain-core
+langsmith>=0.14.9
+python-dotenv
